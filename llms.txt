@@ -20,3 +20,5 @@ Updated: 2026-12-06
 ## Page
 
 - [BTC Quant](https://btcthesis.vercel.app/): the full page with charts, simulator, risks and sources
+- [Markdown copy](https://btcthesis.vercel.app/index.md): the same page as plain Markdown, rebuilt daily
+- [Site as JSON](https://btcthesis.vercel.app/site.json): today's numbers, signals and the thesis as structured data
