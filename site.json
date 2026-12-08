@@ -2,7 +2,7 @@
   "name": "BTC Quant",
   "url": "https://btcthesis.vercel.app/",
   "author": "Lyskey",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "note": "Pattern extrapolation from four past cycles, not financial advice.",
   "formats": {
     "html": "https://btcthesis.vercel.app/",
@@ -11,21 +11,21 @@
     "json": "https://btcthesis.vercel.app/site.json"
   },
   "headline": "Now is the time to accumulate Bitcoin.",
-  "summary": "Bitcoin bear markets end when time runs out or the price falls deep enough. Both have happened: day 427 is inside the bottom window, and the price is inside the $35K–$58K zone right now.",
+  "summary": "Bitcoin bear markets end when time runs out or the price falls deep enough. Both have happened: day 428 is inside the bottom window, and the price is inside the $35K–$58K zone right now.",
   "play": "The play: buy in slices through the window and the zone. Nobody catches the exact low; the edge is being there when it prints.",
   "now": {
-    "price_usd": 48102.0,
+    "price_usd": 47537.0,
     "price_source": "BTC price · live, CoinGecko",
     "low_since_top_usd": 41034.0,
-    "days_since_top": 427.0,
-    "drawdown_from_top_pct": -61.9,
+    "days_since_top": 428.0,
+    "drawdown_from_top_pct": -62.3,
     "cycle_progress_pct": 66.0,
-    "days_to_next_halving_est": 495.0
+    "days_to_next_halving_est": 494.0
   },
   "signals": {
     "time": {
       "on": true,
-      "state": "Inside the window · 25 days left",
+      "state": "Inside the window · 24 days left",
       "rule": "longest mature bear (411 days) plus or minus 10%",
       "window_days": [
         370,
