@@ -1,12 +1,12 @@
 ---
 title: Now is the time to accumulate Bitcoin · BTC Quant
 url: https://btcthesis.vercel.app/
-updated: 2026-11-21
+updated: 2026-12-12
 author: Lyskey
 note: Pattern extrapolation from four past cycles, not financial advice.
 ---
 
-Snapshot · Nov 21, 2026 · Bitcoin cycle thesis
+Live · Dec 12, 2026 · Bitcoin cycle thesis
 
 Both bottom signals are on
 
@@ -26,7 +26,7 @@ Inside the window · 20 days left
 
 Depth signal● On
 
-$57,373 −54.5% from the $126,198 top
+$47,596 −62.3% from the $126,198 top
 
 Target zone: $35K–$58K −54% to −72% from the top
 
@@ -34,9 +34,9 @@ In the zone now
 
 **The play:** buy in slices through the window and the zone. Nobody catches the exact low; the edge is being there when it prints.
 
-$57,373 BTC price · snapshot Nov 21
+$47,596 BTC price · live, CoinGecko
 
-$55,130 lowest since the top
+$41,034 lowest since the top
 
 66% through the 2024–2028 cycle
 
@@ -60,21 +60,21 @@ Since 2015 every rally ran **~1,060 days** from bottom to top (1,068, 1,061, 1,0
 
 _Two lines_
 
-Chart: a straight top line through the 2017, 2021 and 2025 tops reaching $178K to $180K in Sep to Oct 2029, and a rising floor through the 2018 and 2022 bottoms reading $53K today, touched by the $55.1K low.
+Chart: a straight top line through the 2017, 2021 and 2025 tops reaching $178K to $180K in Sep to Oct 2029, and a rising floor through the 2018 and 2022 bottoms reading $53K today, touched by the $41K low.
 
 ## Tops on one line, bottoms on another.
 
-The 2017, 2021 and 2025 tops sit on one straight line, pointing to **$178K–$180K** in Sep–Oct 2029. Underneath, the 2018 bottom, the 2022 bottom and this month's **$55.1K** low all touch one rising floor, which reads about **$53K** today. Equal dollar gains make each top a smaller multiple:
+The 2017, 2021 and 2025 tops sit on one straight line, pointing to **$178K–$180K** in Sep–Oct 2029. Underneath, the 2018 bottom, the 2022 bottom and this month's **$41K** low all touch one rising floor, which reads about **$53K** today. Equal dollar gains make each top a smaller multiple:
 
 ×94 → ×30 → ×8 → ×2
 
 _Signal one · depth_
 
-Chart: drawdowns from top to bottom of 94, 87, 84 and 77.5 percent, the current bear at −56.3%, and the target zone of 54 to 72 percent ($35K to $58K).
+Chart: drawdowns from top to bottom of 94, 87, 84 and 77.5 percent, the current bear at −67.5%, and the target zone of 54 to 72 percent ($35K to $58K).
 
 ## Every bear is a little shallower.
 
-From top to bottom, the falls went −94%, −87%, −84%, −77.5%. The thesis puts this bear's floor between **−54% and −72%**, which is **$35K–$58K**. At **−56.3%**, **the price is in that zone right now**.
+From top to bottom, the falls went −94%, −87%, −84%, −77.5%. The thesis puts this bear's floor between **−54% and −72%**, which is **$35K–$58K**. At **−67.5%**, **the price is in that zone right now**.
 
 _Signal two · time_
 
@@ -174,7 +174,7 @@ Everything above rests on a handful of dates and prices. Open any line to check 
 | Nov 29, 2013 → Jan 14, 2015 | 411 | −87% |
 | Dec 17, 2017 → Dec 15, 2018 | 363 | −84% |
 | Nov 10, 2021 → Nov 21, 2022 | 376 | −77.5% |
-| Oct 6, 2025 → ? | 432 | −56.3% |
+| Oct 6, 2025 → ? | 432 | −67.5% |
 
 | Rally | Days |
 | --- | --- |
@@ -206,7 +206,7 @@ Everything above rests on a handful of dates and prices. Open any line to check 
 | 2013 | Nov 29, 2013 · $1,163 | Jan 14, 2015 · $152 |
 | 2017 | Dec 17, 2017 · $19,783 | Dec 15, 2018 · $3,122 |
 | 2021 | Nov 10, 2021 · $68,789 | Nov 21, 2022 · $15,476 |
-| 2025 | Oct 6, 2025 · $126,198 | zone $35K–$58K · low so far $55.1K |
+| 2025 | Oct 6, 2025 · $126,198 | zone $35K–$58K · low so far $41K |
 
 ### Sources and data
 
@@ -220,4 +220,4 @@ No. Four cycles are not a statistic, and every cycle has broken the previous one
 
 Made by [Lyskey](https://x.com/Lyskey).
 
-Data through Nov 21, 2026
+Data through Dec 12, 2026
