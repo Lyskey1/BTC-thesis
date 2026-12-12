@@ -1,12 +1,12 @@
 ---
 title: Now is the time to accumulate Bitcoin · BTC Quant
 url: https://btcthesis.vercel.app/
-updated: 2026-12-11
+updated: 2026-11-21
 author: Lyskey
 note: Pattern extrapolation from four past cycles, not financial advice.
 ---
 
-Live · Dec 11, 2026 · Bitcoin cycle thesis
+Snapshot · Nov 21, 2026 · Bitcoin cycle thesis
 
 Both bottom signals are on
 
@@ -14,19 +14,19 @@ Chart: the 2024 to 2028 halving cycle drawn as a clock; today is 66% of the way 
 
 # Now is the time to accumulate Bitcoin.
 
-Bitcoin bear markets end when **time runs out** or **the price falls deep enough**. Both have happened: day 431 is inside the bottom window, and the price is inside the $35K–$58K zone right now.
+Bitcoin bear markets end when **time runs out** or **the price falls deep enough**. Both have happened: day 432 is inside the bottom window, and the price is inside the $35K–$58K zone right now.
 
 Time signal● On
 
-431 days since the Oct 6, 2025 top
+432 days since the Oct 6, 2025 top
 
 Window: the longest bear (411 days) ±10% day 370–452 · Oct 11, 2026 → Jan 1, 2027
 
-Inside the window · 21 days left
+Inside the window · 20 days left
 
 Depth signal● On
 
-$46,371 −63.3% from the $126,198 top
+$57,373 −54.5% from the $126,198 top
 
 Target zone: $35K–$58K −54% to −72% from the top
 
@@ -34,13 +34,13 @@ In the zone now
 
 **The play:** buy in slices through the window and the zone. Nobody catches the exact low; the edge is being there when it prints.
 
-$46,371 BTC price · live, CoinGecko
+$57,373 BTC price · snapshot Nov 21
 
-$41,034 lowest since the top
+$55,130 lowest since the top
 
 66% through the 2024–2028 cycle
 
-~491 days to the next halving (Apr 2028)
+~490 days to the next halving (Apr 2028)
 
 _The evidence_
 
@@ -52,37 +52,37 @@ Every ~4 years the halving cuts new supply in half. The same sequence follows ea
 
 _The rhythm_
 
-Chart: up legs of 1,068, 1,061 and 1,050 days from bottom to top, down legs of 363 and 376 days, the current down leg at 431 days, and a projected 1,050 to 1,068 day up leg ending in late 2029.
+Chart: up legs of 1,068, 1,061 and 1,050 days from bottom to top, down legs of 363 and 376 days, the current down leg at 432 days, and a projected 1,050 to 1,068 day up leg ending in late 2029.
 
 ## About three years up, one year down.
 
-Since 2015 every rally ran **~1,060 days** from bottom to top (1,068, 1,061, 1,050), and every fall about **a year** (363, then 376). This fall is at **431 days**. If the rhythm holds, the next 1,060-day rally starts in the bottom window and tops out in **late 2029**.
+Since 2015 every rally ran **~1,060 days** from bottom to top (1,068, 1,061, 1,050), and every fall about **a year** (363, then 376). This fall is at **432 days**. If the rhythm holds, the next 1,060-day rally starts in the bottom window and tops out in **late 2029**.
 
 _Two lines_
 
-Chart: a straight top line through the 2017, 2021 and 2025 tops reaching $178K to $180K in Sep to Oct 2029, and a rising floor through the 2018 and 2022 bottoms reading $53K today, touched by the $41K low.
+Chart: a straight top line through the 2017, 2021 and 2025 tops reaching $178K to $180K in Sep to Oct 2029, and a rising floor through the 2018 and 2022 bottoms reading $53K today, touched by the $55.1K low.
 
 ## Tops on one line, bottoms on another.
 
-The 2017, 2021 and 2025 tops sit on one straight line, pointing to **$178K–$180K** in Sep–Oct 2029. Underneath, the 2018 bottom, the 2022 bottom and this month's **$41K** low all touch one rising floor, which reads about **$53K** today. Equal dollar gains make each top a smaller multiple:
+The 2017, 2021 and 2025 tops sit on one straight line, pointing to **$178K–$180K** in Sep–Oct 2029. Underneath, the 2018 bottom, the 2022 bottom and this month's **$55.1K** low all touch one rising floor, which reads about **$53K** today. Equal dollar gains make each top a smaller multiple:
 
 ×94 → ×30 → ×8 → ×2
 
 _Signal one · depth_
 
-Chart: drawdowns from top to bottom of 94, 87, 84 and 77.5 percent, the current bear at −67.5%, and the target zone of 54 to 72 percent ($35K to $58K).
+Chart: drawdowns from top to bottom of 94, 87, 84 and 77.5 percent, the current bear at −56.3%, and the target zone of 54 to 72 percent ($35K to $58K).
 
 ## Every bear is a little shallower.
 
-From top to bottom, the falls went −94%, −87%, −84%, −77.5%. The thesis puts this bear's floor between **−54% and −72%**, which is **$35K–$58K**. At **−67.5%**, **the price is in that zone right now**.
+From top to bottom, the falls went −94%, −87%, −84%, −77.5%. The thesis puts this bear's floor between **−54% and −72%**, which is **$35K–$58K**. At **−56.3%**, **the price is in that zone right now**.
 
 _Signal two · time_
 
-Chart: bear market lengths of 162, 411, 363 and 376 days, the current bear at 431 days, and the bottom window from day 370 to day 452.
+Chart: bear market lengths of 162, 411, 363 and 376 days, the current bear at 432 days, and the bottom window from day 370 to day 452.
 
 ## And they last about a year.
 
-Mature bears ran 411, 363 and 376 days from top to bottom. This one is at **431 days**, as long as the longest. The window is that record ±10%: **day 370 to 452**, closing around **Jan 1, 2027**.
+Mature bears ran 411, 363 and 376 days from top to bottom. This one is at **432 days**, as long as the longest. The window is that record ±10%: **day 370 to 452**, closing around **Jan 1, 2027**.
 
 _If the rhyme holds_
 
@@ -174,7 +174,7 @@ Everything above rests on a handful of dates and prices. Open any line to check 
 | Nov 29, 2013 → Jan 14, 2015 | 411 | −87% |
 | Dec 17, 2017 → Dec 15, 2018 | 363 | −84% |
 | Nov 10, 2021 → Nov 21, 2022 | 376 | −77.5% |
-| Oct 6, 2025 → ? | 431 | −67.5% |
+| Oct 6, 2025 → ? | 432 | −56.3% |
 
 | Rally | Days |
 | --- | --- |
@@ -196,7 +196,7 @@ Everything above rests on a handful of dates and prices. Open any line to check 
 | Top 2021 → 2025 | 1,426 |
 | Bottom 2015 → 2018 | 1,431 |
 | Bottom 2018 → 2022 | 1,437 |
-| Bottom 2022 → ? | 1,481 |
+| Bottom 2022 → ? | 1,482 |
 
 ### Every top and bottom
 
@@ -206,7 +206,7 @@ Everything above rests on a handful of dates and prices. Open any line to check 
 | 2013 | Nov 29, 2013 · $1,163 | Jan 14, 2015 · $152 |
 | 2017 | Dec 17, 2017 · $19,783 | Dec 15, 2018 · $3,122 |
 | 2021 | Nov 10, 2021 · $68,789 | Nov 21, 2022 · $15,476 |
-| 2025 | Oct 6, 2025 · $126,198 | zone $35K–$58K · low so far $41K |
+| 2025 | Oct 6, 2025 · $126,198 | zone $35K–$58K · low so far $55.1K |
 
 ### Sources and data
 
@@ -220,4 +220,4 @@ No. Four cycles are not a statistic, and every cycle has broken the previous one
 
 Made by [Lyskey](https://x.com/Lyskey).
 
-Data through Dec 11, 2026
+Data through Nov 21, 2026
