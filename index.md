@@ -1,12 +1,12 @@
 ---
 title: Now is the time to accumulate Bitcoin · BTC Quant
 url: https://btcthesis.vercel.app/
-updated: 2026-12-24
+updated: 2026-12-25
 author: Lyskey
 note: Pattern extrapolation from four past cycles, not financial advice.
 ---
 
-Live · Dec 24, 2026 · Bitcoin cycle thesis
+Live · Dec 25, 2026 · Bitcoin cycle thesis
 
 Both bottom signals are on
 
@@ -14,19 +14,19 @@ Chart: the 2024 to 2028 halving cycle drawn as a clock; today is 67% of the way 
 
 # Now is the time to accumulate Bitcoin.
 
-Bitcoin bear markets end when **time runs out** or **the price falls deep enough**. Both have happened: day 444 is inside the bottom window, and the price is inside the $35K–$58K zone right now.
+Bitcoin bear markets end when **time runs out** or **the price falls deep enough**. Both have happened: day 445 is inside the bottom window, and the price is inside the $35K–$58K zone right now.
 
 Time signal● On
 
-444 days since the Oct 6, 2025 top
+445 days since the Oct 6, 2025 top
 
 Window: the longest bear (411 days) ±10% day 370–452 · Oct 11, 2026 → Jan 1, 2027
 
-Inside the window · 8 days left
+Inside the window · 7 days left
 
 Depth signal● On
 
-$47,852 −62.1% from the $126,198 top
+$49,872 −60.5% from the $126,198 top
 
 Target zone: $35K–$58K −54% to −72% from the top
 
@@ -34,13 +34,13 @@ In the zone now
 
 **The play:** buy in slices through the window and the zone. Nobody catches the exact low; the edge is being there when it prints.
 
-$47,852 BTC price · live, CoinGecko
+$49,872 BTC price · live, CoinGecko
 
 $41,034 lowest since the top
 
 67% through the 2024–2028 cycle
 
-~478 days to the next halving (Apr 2028)
+~477 days to the next halving (Apr 2028)
 
 _The evidence_
 
@@ -52,11 +52,11 @@ Every ~4 years the halving cuts new supply in half. The same sequence follows ea
 
 _The rhythm_
 
-Chart: up legs of 1,068, 1,061 and 1,050 days from bottom to top, down legs of 363 and 376 days, the current down leg at 444 days, and a projected 1,050 to 1,068 day up leg ending in late 2029.
+Chart: up legs of 1,068, 1,061 and 1,050 days from bottom to top, down legs of 363 and 376 days, the current down leg at 445 days, and a projected 1,050 to 1,068 day up leg ending in late 2029.
 
 ## About three years up, one year down.
 
-Since 2015 every rally ran **~1,060 days** from bottom to top (1,068, 1,061, 1,050), and every fall about **a year** (363, then 376). This fall is at **444 days**. If the rhythm holds, the next 1,060-day rally starts in the bottom window and tops out in **late 2029**.
+Since 2015 every rally ran **~1,060 days** from bottom to top (1,068, 1,061, 1,050), and every fall about **a year** (363, then 376). This fall is at **445 days**. If the rhythm holds, the next 1,060-day rally starts in the bottom window and tops out in **late 2029**.
 
 _Two lines_
 
@@ -78,11 +78,11 @@ From top to bottom, the falls went −94%, −87%, −84%, −77.5%. The thesis 
 
 _Signal two · time_
 
-Chart: bear market lengths of 162, 411, 363 and 376 days, the current bear at 444 days, and the bottom window from day 370 to day 452.
+Chart: bear market lengths of 162, 411, 363 and 376 days, the current bear at 445 days, and the bottom window from day 370 to day 452.
 
 ## And they last about a year.
 
-Mature bears ran 411, 363 and 376 days from top to bottom. This one is at **444 days**, as long as the longest. The window is that record ±10%: **day 370 to 452**, closing around **Jan 1, 2027**.
+Mature bears ran 411, 363 and 376 days from top to bottom. This one is at **445 days**, as long as the longest. The window is that record ±10%: **day 370 to 452**, closing around **Jan 1, 2027**.
 
 _If the rhyme holds_
 
@@ -174,7 +174,7 @@ Everything above rests on a handful of dates and prices. Open any line to check 
 | Nov 29, 2013 → Jan 14, 2015 | 411 | −87% |
 | Dec 17, 2017 → Dec 15, 2018 | 363 | −84% |
 | Nov 10, 2021 → Nov 21, 2022 | 376 | −77.5% |
-| Oct 6, 2025 → ? | 444 | −67.5% |
+| Oct 6, 2025 → ? | 445 | −67.5% |
 
 | Rally | Days |
 | --- | --- |
@@ -196,7 +196,7 @@ Everything above rests on a handful of dates and prices. Open any line to check 
 | Top 2021 → 2025 | 1,426 |
 | Bottom 2015 → 2018 | 1,431 |
 | Bottom 2018 → 2022 | 1,437 |
-| Bottom 2022 → ? | 1,494 |
+| Bottom 2022 → ? | 1,495 |
 
 ### Every top and bottom
 
@@ -220,4 +220,4 @@ No. Four cycles are not a statistic, and every cycle has broken the previous one
 
 Made by [Lyskey](https://x.com/Lyskey).
 
-Data through Dec 24, 2026
+Data through Dec 25, 2026
